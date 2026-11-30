@@ -107,6 +107,6 @@ Công cụ: **Claude Code (model Claude Opus 5.5)** chạy trong VS Code.
 | Viết JTBD, bảng bốn lực §2 | AI viết nháp | Đánh dấu rõ chỗ nào là *giả định* (cách làm cũ, kênh tự phục vụ). Đối chiếu lực "thói quen" với sự kiện Microsoft chặn extension C/C++. |
 | Bóc lớp, gắn nhãn bền / bù model yếu, chọn độ dày §3 | AI viết nháp | Với từng lớp, hỏi lại câu "model ngày mai". Cố ý không để lớp nào cũng "bền": có 2 lớp loại một và 1 lớp là rủi ro. Vế "sai nếu" dùng một số đo kiểm được (thị phần Ramp). |
 | Dự đoán §4 | AI viết nháp | Mỗi dự đoán trỏ về một lớp ở §3 và một nước đi hay một lực ở §2, kèm cách kiểm cụ thể. |
-| Rà soát cuối, soát chéo nhãn với bạn cùng bàn, quyết định nộp | **Mình** | *(Ghi lại bạn cùng bàn đồng ý hay phản biện nhãn nào và mình có sửa gì.)* |
+| Rà soát cuối, soát chéo nhãn với bạn cùng bàn, quyết định nộp | Mình | bạn không có ý kiến để sửa gì  |
 
 **Giới hạn đã biết:** mình chưa tự dùng thử Cursor bản sau sáp nhập. Phần trải nghiệm dựa trên blog, changelog, forum và báo chí. Số thị phần 41% → 26% là dữ liệu chi tiêu doanh nghiệp của Ramp do CNBC trích dẫn, không phải số người dùng.
